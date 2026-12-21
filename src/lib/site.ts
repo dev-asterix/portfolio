@@ -12,10 +12,10 @@ export const SITE = {
   tagline: "Developer tools, shipped.",
   headline: "Software for developers, built to be used.",
   description:
-    "astrx.dev is home to open-source developer tools, apps and libraries — NexQL for PostgreSQL, " +
+    "astrx.dev is home to open-source developer tools, apps and libraries — NexQL for PostgreSQL (desktop, VS Code and MCP), " +
     "pacpad, drawdown and more. Every product here is shipped and open source.",
   /** "Now shipping" status pill on the website. Keep it current. */
-  now: "Now shipping NexQL & NexQL MCP",
+  now: "Now shipping NexQL Desktop, VS Code & MCP",
   /** Footer sign-off. */
   signoff: "Small tools, made carefully.",
   siteUrl: "https://astrx.dev",

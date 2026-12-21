@@ -71,7 +71,7 @@ export function ContactLinks() {
 }
 
 /** Mono "01 — Title" section heading. */
-export function SectionHeading({ index, id, title, sub }: { index: string; id: string; title: string; sub?: React.ReactNode }) {
+export function SectionHeading({ index, id, title, sub, badge }: { index: string; id: string; title: string; sub?: React.ReactNode; badge?: string }) {
   return (
     <div className="flex flex-col gap-1.5">
       <p aria-hidden className="font-mono text-xs tracking-widest text-cyan-glowing">
@@ -79,6 +79,11 @@ export function SectionHeading({ index, id, title, sub }: { index: string; id: s
       </p>
       <h2 id={id} className="text-2xl font-semibold tracking-tight sm:text-3xl">
         {title}
+        {badge && (
+          <span className="ml-3 inline-flex translate-y-[-3px] items-center rounded-full border border-cyan-glowing/40 bg-cyan-glowing/10 px-2.5 py-0.5 align-middle font-mono text-[10px] font-medium uppercase tracking-widest text-cyan-glowing">
+            {badge}
+          </span>
+        )}
       </h2>
       {sub && <p className="text-sm text-foreground/60">{sub}</p>}
     </div>

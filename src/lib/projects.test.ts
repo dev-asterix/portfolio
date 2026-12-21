@@ -33,16 +33,20 @@ describe('project registry', () => {
     const featured = featuredProjects().map((p) => p.slug).sort();
     expect(featured).toEqual(
       ['and-the-time-is', 'asterix-os', 'divulge', 'drawdown', 'glog', 'go-func-collections',
-       'nexql', 'nexql-mcp', 'nexql-themes', 'pacpad', 'task-master'].sort(),
+       'nexql', 'nexql-desktop', 'nexql-mcp', 'nexql-themes', 'pacpad', 'task-master'].sort(),
     );
   });
 
   it('groups the NexQL-OSS projects together', () => {
     expect(PROJECT_GROUPS.map((g) => g.id)).toContain('nexql');
     const nexql = projectsInGroup('nexql');
-    expect(nexql.map((p) => p.slug)).toEqual(['nexql', 'nexql-mcp', 'nexql-themes']);
+    expect(nexql.map((p) => p.slug)).toEqual(['nexql', 'nexql-desktop', 'nexql-mcp', 'nexql-themes']);
     for (const p of nexql) expect(p.owner).toBe('NexQL-OSS');
     for (const p of PROJECTS) if (p.group) expect(PROJECT_GROUPS.some((g) => g.id === p.group)).toBe(true);
+  });
+
+  it('marks NexQL as the flagship group', () => {
+    expect(PROJECT_GROUPS.filter((g) => g.flagship).map((g) => g.id)).toEqual(['nexql']);
   });
 
   it('features NexQL first', () => {

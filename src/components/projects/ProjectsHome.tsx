@@ -80,7 +80,7 @@ export default async function ProjectsHome() {
             style={{ "--d": "270ms" } as React.CSSProperties}
           >
             astrx.dev is home to <span className="keyword-interactive">open-source developer tools</span>, apps and
-            libraries — <span className="keyword-interactive">NexQL for PostgreSQL</span>, pacpad, drawdown and more.
+            libraries — led by <span className="keyword-interactive">NexQL for PostgreSQL</span> (desktop, VS Code and MCP), pacpad, drawdown and more.
             Every product here is shipped and <span className="keyword-interactive">open source</span>.
           </p>
 
@@ -143,6 +143,7 @@ export default async function ProjectsHome() {
               index="01"
               id="nexql-heading"
               title={nexql.name}
+              badge={nexql.flagship ? "Flagship" : undefined}
               sub={
                 <>
                   <span className="text-foreground/80">{nexql.tagline}</span> {nexql.description}

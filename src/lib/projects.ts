@@ -36,6 +36,8 @@ export interface ProjectGroup {
   tagline: string;
   description: string;
   links: ProjectLink[];
+  /** The product line this site leads with — shown first and badged "Flagship". */
+  flagship?: boolean;
 }
 
 export const PROJECT_GROUPS: ProjectGroup[] = [
@@ -43,12 +45,14 @@ export const PROJECT_GROUPS: ProjectGroup[] = [
     id: "nexql",
     name: "NexQL",
     org: "NexQL-OSS",
+    flagship: true,
     tagline: "Open-source PostgreSQL tooling for developers and AI agents.",
     description:
-      "A database workbench inside VS Code, a schema-aware MCP server that lets agents query Postgres safely, " +
-      "and a colour-theme family designed for database work.",
+      "A native desktop workbench, a database workbench inside VS Code, a schema-aware MCP server that lets agents " +
+      "query Postgres safely, and a colour-theme family designed for database work.",
     links: [
       { label: "nexql.astrx.dev", url: "https://nexql.astrx.dev" },
+      { label: "Download NexQL Desktop", url: "https://nexql.astrx.dev/desktop/download" },
       { label: "NexQL-OSS on GitHub", url: "https://github.com/NexQL-OSS" },
     ],
   },
@@ -124,6 +128,35 @@ export const PROJECTS: Project[] = [
       },
     ],
     demoId: "NexQL",
+    icon: NEXQL_ICON,
+  },
+  {
+    slug: "nexql-desktop",
+    name: "NexQL Desktop",
+    owner: "NexQL-OSS",
+    repo: "desktop",
+    tagline: "A native PostgreSQL workbench, written in Rust and drawn on the GPU.",
+    description:
+      "A standalone app for Linux, macOS and Windows that opens every connection in READ mode and keeps your " +
+      "history encrypted. It shares one config with NexQL for VS Code and NexQL MCP.",
+    why:
+      "Not every database session belongs in an editor. NexQL Desktop gives you the same guarded, keyboard-first workbench as its own fast app, with writes behind an explicit switch.",
+    highlights: [
+      "Read-only by default: writes need an explicit switch per connection",
+      "Command palette, SQL notebooks, EXPLAIN plans, schema diagrams and a live dashboard",
+      "An assistant that proposes SQL and waits for your approval before anything runs",
+      "Shares connections and settings with the VS Code extension and the MCP server",
+    ],
+    category: "Developer tools",
+    language: "Rust",
+    stack: ["Rust", "GPU rendering", "PostgreSQL", "MCP"],
+    featured: true,
+    group: "nexql",
+    liveUrl: "https://nexql.astrx.dev/desktop",
+    links: [
+      { label: "Download", url: "https://nexql.astrx.dev/desktop/download" },
+      { label: "Releases", url: "https://github.com/NexQL-OSS/desktop/releases/latest" },
+    ],
     icon: NEXQL_ICON,
   },
   {
