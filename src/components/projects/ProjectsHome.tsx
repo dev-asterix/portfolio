@@ -173,9 +173,9 @@ export default async function ProjectsHome() {
               <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-cyan-glowing" />
               github.com/{nexql.org}
             </p>
-            <ul className="relative z-10 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
-              {nexqlProjects.map((p, i) => (
-                <li key={p.slug} className={`reveal ${i === 0 ? "md:col-span-2 lg:col-span-1" : ""}`}>
+            <ul className="relative z-10 grid grid-cols-1 gap-4 md:grid-cols-2">
+              {nexqlProjects.map((p) => (
+                <li key={p.slug} className="reveal">
                   <FeaturedProjectCard project={p} showCategory={false} />
                 </li>
               ))}

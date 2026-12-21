@@ -155,7 +155,6 @@ export const PROJECTS: Project[] = [
     liveUrl: "https://nexql.astrx.dev/desktop",
     links: [
       { label: "Download", url: "https://nexql.astrx.dev/desktop/download" },
-      { label: "Releases", url: "https://github.com/NexQL-OSS/desktop/releases/latest" },
     ],
     icon: NEXQL_ICON,
   },
