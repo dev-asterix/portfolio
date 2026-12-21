@@ -156,7 +156,7 @@ export const PROJECTS: Project[] = [
     links: [
       { label: "Download", url: "https://nexql.astrx.dev/desktop/download" },
     ],
-    icon: NEXQL_ICON,
+    icon: "/icons/nexql-desktop.png",
   },
   {
     slug: "nexql-mcp",
@@ -182,7 +182,7 @@ export const PROJECTS: Project[] = [
     group: "nexql",
     liveUrl: "https://nexql-mcp.astrx.dev",
     links: [{ label: "Install", url: "https://nexql-mcp.astrx.dev/install" }],
-    icon: NEXQL_ICON,
+    icon: "/icons/nexql-mcp.png",
   },
   {
     slug: "nexql-themes",
